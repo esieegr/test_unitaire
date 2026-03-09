@@ -10,5 +10,4 @@ import org.junit.platform.suite.api.Suite;
     BankAccountTest.class
 })
 public class BankingTestSuite {
-    // Cette classe reste vide, elle sert de "dossier" pour lancer tous les tests.
 }
