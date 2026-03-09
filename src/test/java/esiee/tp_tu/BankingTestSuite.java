@@ -10,4 +10,5 @@ import org.junit.platform.suite.api.Suite;
     BankAccountTest.class
 })
 public class BankingTestSuite {
+    
 }
